@@ -6,7 +6,7 @@ date = 2026-12-09 17:21
 abi = 633
 packages = 165
 board = armpi
-serial = 27
+serial = 28
 
 [gpudemo]
 title = GPU
@@ -2091,18 +2091,18 @@ content = dde294d0fda2ad0964fb7bd9574638a0082f483b462d661d6415eb5fa818dc6e
 
 [primevideo]
 title = Prime Video
-version = 1.0.0
+version = 1.0.1
 category = Multimédia
 author = Korin OS
 summary = 
-size = 113986
-installed = 239081
-sha256 = 6a5db9ed54bef5cdb22434aa302f06c084cd55adbe22681fd8942c99d2b385ba
-file = pi/primevideo-1.0.0.opk
+size = 114359
+installed = 239433
+sha256 = d1cd2ec87ae4c5ee3f624d2dd24eaa857faf4aa52c70879a2b7abb8dbdda7d02
+file = pi/primevideo-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 42f24a77b2b832f155c1fbd05108bc33cafa95606145c5b61fb56643be2f5311
+content = 56b03099a5b1a9945f298a2bedf62938b4bb7adf41e135e4cf7e6fd4bf795799
 
 [qbasic]
 title = QBasic
