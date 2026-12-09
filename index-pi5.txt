@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-09 17:20
+date = 2026-12-09 17:21
 abi = 633
 packages = 165
 board = armpi
-serial = 25
+serial = 26
 
 [gpudemo]
 title = GPU
@@ -1461,18 +1461,18 @@ content = 0a8a0c9d7fc4a217d78683f17ec4507b6a415ad199ec31fc7af265c5fcc1b150
 
 [disneyplus]
 title = Disney+
-version = 1.0.0
+version = 1.0.1
 category = Multimédia
 author = Korin OS
 summary = 
-size = 113435
-installed = 238992
-sha256 = f3d161331118495ccb4c8cdc1269434dc0c4c46afaf35905dd2ae22866559f84
-file = pi/disneyplus-1.0.0.opk
+size = 113929
+installed = 239586
+sha256 = 41a167559f8f491bac50098327e4a3275a00071b0b737c3472f25ca2c75fab86
+file = pi/disneyplus-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 5eaa0d255ca7450c5f5ea1f81336e64764777ffaa9ec5df9fdc60875133705da
+content = 19af12d98b4b78d497c39bd56f8b3bffc68001dee4c054f5a0a4359500746865
 
 [drums]
 title = Boîte à rythmes
