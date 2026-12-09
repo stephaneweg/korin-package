@@ -6,7 +6,7 @@ date = 2026-12-09 22:49
 abi = 633
 packages = 165
 board = armpi
-serial = 40
+serial = 41
 
 [gpudemo]
 title = GPU
@@ -1460,19 +1460,19 @@ restart = 0
 content = 0a8a0c9d7fc4a217d78683f17ec4507b6a415ad199ec31fc7af265c5fcc1b150
 
 [disneyplus]
-title = Disney+
-version = 1.0.1
-category = Multimédia
+title = disneyplus
+version = 1.0.2
+category = Autres
 author = Korin OS
 summary = 
-size = 113929
-installed = 239586
-sha256 = 41a167559f8f491bac50098327e4a3275a00071b0b737c3472f25ca2c75fab86
-file = pi/disneyplus-1.0.1.opk
+size = 113990
+installed = 239714
+sha256 = 549420bebbb7dc87dc1cdbb9c37ddd3674c9170527623f4119509dea8c420969
+file = pi/disneyplus-1.0.2.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 19af12d98b4b78d497c39bd56f8b3bffc68001dee4c054f5a0a4359500746865
+content = 5c9e7da2910865535bc86f5f7d6402a8abfb9a75c1ea688f84ddef5a0023256d
 
 [drums]
 title = Boîte à rythmes
