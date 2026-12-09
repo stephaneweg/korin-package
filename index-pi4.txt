@@ -6,7 +6,7 @@ date = 2026-12-09 21:23
 abi = 633
 packages = 165
 board = armpi
-serial = 33
+serial = 34
 
 [gpudemo]
 title = GPU
@@ -340,18 +340,18 @@ content = 6323dec095198f6fcdfe6ccaefdf3869d1ebb7d001f4a2a8e871aed0e0d56207
 
 [pkgman]
 title = Logiciels
-version = 1.0.13
+version = 1.0.14
 category = Système
 author = Korin OS
 summary = Les paquets : la commande pkg, le gestionnaire Logiciels, le service pkgd
-size = 4902026
-installed = 9486275
-sha256 = 555893f1322ec1642d2d9503f0ada08b18e293aca4eefb10c3514a9e55a8fd7f
-file = pi/pkgman-1.0.13.opk
+size = 4920881
+installed = 9522619
+sha256 = 7e188d3a848c577e84932afc74f3d5278c3d8be29825294a821f495ab8966ee7
+file = pi/pkgman-1.0.14.opk
 needs = abi >= 633
 required = 1
 restart = 0
-content = 07f06e173039986f774f6632750d5e7e70d56e77073be831708dff6061b8a74e
+content = e646ec32cad15c45870bd3abed4744971d78d90f7b65437185edcdb34a2dc90e
 
 [pi-firmware]
 title = Firmware du Raspberry Pi
