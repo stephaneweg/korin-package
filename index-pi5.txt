@@ -6,7 +6,7 @@ date = 2026-12-09 17:20
 abi = 633
 packages = 165
 board = armpi
-serial = 24
+serial = 25
 
 [gpudemo]
 title = GPU
@@ -1941,18 +1941,18 @@ content = aaa643d2e8131188c2896f73b26f98a14d160f2bfcf13083e7cad3ea8d436a23
 
 [netflix]
 title = Netflix
-version = 1.0.0
+version = 1.0.1
 category = Multimédia
 author = Korin OS
 summary = 
-size = 112941
-installed = 239178
-sha256 = a48c4986445793eedda490f5b855d044b6be0d6636e47d731226d3ed5b5941dc
-file = pi/netflix-1.0.0.opk
+size = 113293
+installed = 239495
+sha256 = 304aae34757fead59b38a5b2529758a2466000d48b50d4771f232e5e5c24694b
+file = pi/netflix-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = b221ffdc755bb2b463a4929fbc175094a3fb159c346631c43a98941f548d490c
+content = ab276fdd9ca01796971825af1cf103c11ee40f555bcef875cd27e78749c5a6ee
 
 [notes]
 title = Notes
