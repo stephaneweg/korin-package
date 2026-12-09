@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-09 17:21
+date = 2026-12-09 17:22
 abi = 633
 packages = 165
 board = armpi
-serial = 28
+serial = 29
 
 [gpudemo]
 title = GPU
@@ -2481,18 +2481,18 @@ content = d1a35beb06803b939bcad31e55022d1ab608e4cbbb19b302e8a6018c5154b8dd
 
 [win16]
 title = Windows 3.x
-version = 1.0.0
+version = 1.0.1
 category = Émulateurs
 author = Korin OS
 summary = 
-size = 574749
-installed = 1355171
-sha256 = 790d3cccafb83b79c5df8a770834da73978e0ed46fb6ca2d96d0347c26415283
-file = pi/win16-1.0.0.opk
+size = 614810
+installed = 1432995
+sha256 = c478cbe32e28052ce19beacecf0b048622189e89ed2a88dfb33db57e34145579
+file = pi/win16-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = d236daf209f88b6b1c87f39c026879ce40c2c474be35c6e8fe2a6ae64292f7a0
+content = 5d77af4e85d74d81999676aafdaddee4b95a61c05e7c1696565668227be3a91d
 
 [xamlload]
 title = xamlload
