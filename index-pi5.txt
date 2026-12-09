@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-09 22:49
+date = 2026-12-09 22:50
 abi = 633
 packages = 165
 board = armpi
-serial = 41
+serial = 42
 
 [gpudemo]
 title = GPU
@@ -2090,19 +2090,19 @@ restart = 0
 content = dde294d0fda2ad0964fb7bd9574638a0082f483b462d661d6415eb5fa818dc6e
 
 [primevideo]
-title = Prime Video
-version = 1.0.1
-category = Multimédia
+title = primevideo
+version = 1.0.2
+category = Autres
 author = Korin OS
 summary = 
-size = 114359
-installed = 239433
-sha256 = d1cd2ec87ae4c5ee3f624d2dd24eaa857faf4aa52c70879a2b7abb8dbdda7d02
-file = pi/primevideo-1.0.1.opk
+size = 114422
+installed = 239561
+sha256 = 1a2ac6a6264b7bafa22649e92893d1e39000dffe25d48777ecba5a93670e4292
+file = pi/primevideo-1.0.2.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 56b03099a5b1a9945f298a2bedf62938b4bb7adf41e135e4cf7e6fd4bf795799
+content = 02298dfb3376323bc0cf9e2ff5115a12ae35b04660e37490e110892eb02c3cf0
 
 [qbasic]
 title = QBasic
