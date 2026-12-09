@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-09 16:17
+date = 2026-12-09 17:22
 abi = 633
 packages = 117
 board = pc
-serial = 126
+serial = 127
 
 [avdemo]
 title = Avalonia
@@ -146,18 +146,18 @@ content = c45a40982947947770e5e158e69a222ef41ad13dab9e4db2b961920226586572
 
 [win16]
 title = Windows 3.x
-version = 1.0.7
+version = 1.0.8
 category = Émulateurs
 author = Korin OS
 summary = 
-size = 731854
-installed = 1655185
-sha256 = 86e537dc0183dfceb277688059f1de2fe30e3bf6182d927dc9e13026c1a4a353
-file = pc/win16-1.0.7.opk
+size = 737414
+installed = 1667473
+sha256 = c58116003c94072856339726295c1bf978ce8b05d6525adbd171e656ce953941
+file = pc/win16-1.0.8.opk
 needs = abi >= 626
 required = 0
 restart = 0
-content = 516a8587fc244059df633bf7f0952852e7a2d91f74a812c28ca8a9387ea8c7ad
+content = 157a86027c06b0d9600ff57beaeef7d8f5cb47e62c65364c62926e12800c429b
 
 [morpho]
 title = Morpho
