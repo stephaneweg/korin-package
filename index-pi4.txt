@@ -6,7 +6,7 @@ date = 2026-12-09 22:50
 abi = 633
 packages = 165
 board = armpi
-serial = 42
+serial = 43
 
 [gpudemo]
 title = GPU
@@ -2360,19 +2360,19 @@ restart = 0
 content = 7d8457b91999d64dcc55463f3e06dcbe0018c9594318dfde1235a7e233866111
 
 [tf1plus]
-title = TF1+
-version = 1.0.1
-category = Multimédia
+title = tf1plus
+version = 1.0.2
+category = Autres
 author = Korin OS
 summary = 
-size = 115105
-installed = 239556
-sha256 = 54afb5697911138cf914096e1a3d1a4a6f4f4cc17868896796796ca05ba028d2
-file = pi/tf1plus-1.0.1.opk
+size = 115167
+installed = 239684
+sha256 = b24afd7c9a5b1f5ba4b305157eb6e31ec0c792d50118b3e461f0a56b8bd4c749
+file = pi/tf1plus-1.0.2.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = fec2e9e4e38613f824a7dd610d67669b1ba438f6f253829473c6a5a7f34ce6a9
+content = a2083ddb2eff8a6ed5d1e6702ff0ed2d180800696229743cf03f5c6470bb4635
 
 [turtle]
 title = Turtle Quest
