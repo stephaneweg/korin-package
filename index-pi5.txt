@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-09 16:00
+date = 2026-12-09 17:20
 abi = 633
 packages = 165
 board = armpi
-serial = 23
+serial = 24
 
 [gpudemo]
 title = GPU
@@ -2271,18 +2271,18 @@ content = fe91f129370e7250d6ec20dcb3abb9b0d9924aba384605641a96a66e8936c719
 
 [spotify]
 title = Spotify
-version = 1.0.0
+version = 1.0.1
 category = Musique
 author = Korin OS
 summary = 
-size = 116281
-installed = 240736
-sha256 = b0a1b882e08508f480cfa4e6b2172d57576aa3de47b17b50e5170bd09bb0cab0
-file = pi/spotify-1.0.0.opk
+size = 116547
+installed = 240927
+sha256 = b170e71f76f9dca3614e0f710a1f0bd1f7e10caedf05899851034073e1adc3ce
+file = pi/spotify-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 6a81c959b6482e7015c5a84001e4cbcfc6369c0004d745e8570d6a5a1ff9ff6b
+content = d9764bc048c4bd3f6b52169fe55cb8b95229d78ac50e484573d3143cf8590a88
 
 [studio]
 title = Studio
