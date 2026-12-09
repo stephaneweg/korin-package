@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-09 21:23
+date = 2026-12-09 21:27
 abi = 633
 packages = 165
 board = armpi
-serial = 34
+serial = 35
 
 [gpudemo]
 title = GPU
@@ -1086,18 +1086,18 @@ content = e4c651b7843d5553bc140234306ca3e2547f5a6fadeae616f27d1fe2dcde7bca
 
 [linuxhost]
 title = Hôte Linux
-version = 1.0.0
+version = 1.0.1
 category = Développement
 author = Korin OS
-summary = Lance des programmes de Linux arm64 sur Korin, sans les modifier (linuxhost run PROGRAMME)
-size = 275755
+summary = Lance des programmes de Linux arm64 sur Korin, sans les modifier (linuxhost run PROGRAMME) : ce qui fait tourner Claude Code
+size = 275810
 installed = 642612
-sha256 = 8bd375f4f306ae49dca2bb226436b6fd779ccb9bd7aa4ecb66dafc4af410f8f4
-file = pi/linuxhost-1.0.0.opk
+sha256 = d49fc6c59e7a67caa3e1304a3a4a470baac7c1518b3c93bb6b3ce152ec2f4d1a
+file = pi/linuxhost-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = cbcb17ba454ab2570914ee100eb72f169b954417344dd95ada3291f85f280890
+content = ef53dd46989032aefe084f40bc918c3f453fa1e7069931d5fa2a8f594854cc22
 
 [armpi]
 title = Système Korin OS
