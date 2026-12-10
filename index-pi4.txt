@@ -2,11 +2,11 @@
 [repo]
 model = pi4
 name = korin-packages
-date = 2026-12-10 00:44
+date = 2026-12-10 08:47
 abi = 633
 packages = 165
 board = armpi
-serial = 47
+serial = 48
 
 [gpudemo]
 title = GPU
@@ -340,18 +340,18 @@ content = 6323dec095198f6fcdfe6ccaefdf3869d1ebb7d001f4a2a8e871aed0e0d56207
 
 [pkgman]
 title = Logiciels
-version = 1.0.15
+version = 1.0.16
 category = Système
 author = Korin OS
 summary = Les paquets : la commande pkg, le gestionnaire Logiciels, le service pkgd
-size = 4921620
-installed = 9522619
-sha256 = 51d6a9e13bfe5cb0e2d2d647c4151cdb01ae8fbdcbc51988fac10873d394622b
-file = pi/pkgman-1.0.15.opk
+size = 4922826
+installed = 9526731
+sha256 = e9046d5e52ae956bea311603b684e7e181b9b5af4dd076cab359ceffbe09a750
+file = pi/pkgman-1.0.16.opk
 needs = abi >= 633
 required = 1
 restart = 0
-content = f831fc16f1bd6c9721f86cfa0fbb83321aca4e78ce7119367bd6b4ebf0c2411e
+content = e1aebc5c489f1d98001d37faf137a9d4cdd2d7151598b544f6d619cdc5f70448
 
 [pi-firmware]
 title = Firmware du Raspberry Pi
