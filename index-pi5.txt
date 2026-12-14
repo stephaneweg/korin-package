@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-14 16:52
+date = 2026-12-14 16:53
 abi = 633
 packages = 165
 board = armpi
-serial = 52
+serial = 53
 
 [gpudemo]
 title = GPU
@@ -2511,15 +2511,15 @@ content = 73ab2b570ac9d585e7ab6b123a76686b7f53dd645984138c037593626d3b4ee7
 
 [claude-code]
 title = Claude Code
-version = 2.1.330
+version = 2.1.330.1
 category = Développement
 author = Korin OS
 summary = Claude Code, l'agent de code d'Anthropic, par votre abonnement Claude (Pro, Max, Team) : la commande claude au Terminal (téléchargé chez Anthropic à l'installation, 380 Mo)
-size = 561654
-installed = 381183773
-sha256 = 2073a24ff37097937fa3ae74654f16cf5c492a2e72087205b28c801ec5f5c043
-file = pi/claude-code-2.1.330.opk
+size = 561789
+installed = 381184038
+sha256 = bc07c2afc48ccf920444a44b21ef15055f2537393188f2080efd84cd70a7f807
+file = pi/claude-code-2.1.330.1.opk
 needs = linuxhost >= 1.0.1, bash, git, rg, python, pkgman >= 1.0.13, abi >= 633
 required = 0
 restart = 0
-content = fc2d60e2b24a00eafcb6d42cffe67e259a97d9bd9375cba64b323d5a9b7c8d7d
+content = c8491976478ab06f7d3ff4ea2d046e026af07bb351d05b2c78dae6965c1831d4
