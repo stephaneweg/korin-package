@@ -2,11 +2,11 @@
 [repo]
 model = pi4
 name = korin-packages
-date = 2026-12-15 18:53
+date = 2026-12-15 18:54
 abi = 633
 packages = 165
 board = armpi
-serial = 56
+serial = 57
 
 [gpudemo]
 title = GPU
@@ -1746,18 +1746,18 @@ content = 1444759af0b48e34ac55b34040ad01da6cf97f91a710c062a2505cda5742283d
 
 [koton]
 title = Koton
-version = 1.0.9
+version = 1.0.10
 category = Musique
 author = Korin OS
 summary = Le studio de musique
-size = 1949321
-installed = 3556411
-sha256 = 98d90ad3f96f412d020b4f59a62d4d2b122cddf80e798d5cc4d75a5a7dda267e
-file = pi/koton-1.0.9.opk
+size = 1949471
+installed = 3560507
+sha256 = 2debda91d65dd81ffb3e453d36496cbbdb1aaa8168d5d45f94993596fcc797d7
+file = pi/koton-1.0.10.opk
 needs = llm, abi >= 633
 required = 0
 restart = 0
-content = 549c89ef61b5865801fd86d0a72b0add366bf05621dca317d062521466e71881
+content = 350ba48507bb75baf714fc916b33e937442d64404c8f667e90ec7fad5ff1a057
 
 [letters]
 title = Letters
