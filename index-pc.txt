@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-09 22:57
+date = 2026-12-15 12:12
 abi = 633
 packages = 117
 board = pc
-serial = 131
+serial = 132
 
 [avdemo]
 title = Avalonia
@@ -576,18 +576,18 @@ content = 2c98d9bc1ff979880952f50eb1e9e4a8a37a4235cdbb54a4cdd6d0c2a55c3520
 
 [llm]
 title = llm
-version = 1.0.3
+version = 1.0.4
 category = Développement
 author = Korin OS
 summary = Une réponse d'un modèle de langage (Gemini, Groq, Mistral, Claude, DeepSeek, Grok, OpenAI) en HTTPS, ou un téléchargement : l'aide de Koton, utilisable depuis le shell
-size = 2210075
-installed = 5718744
-sha256 = 6ef9d96725f22c3dac9ba487dac0612977e8c38f45b40dbb7be8a99620fa8733
-file = pc/llm-1.0.3.opk
+size = 2221417
+installed = 5743320
+sha256 = ffc0f5e76a22ed9b856c286ac970e68f27bbe3a8b2727afa4c39109e0d60700c
+file = pc/llm-1.0.4.opk
 needs = abi >= 626
 required = 0
 restart = 0
-content = 8cd95e76e1ea67e7b5d2e5378ff035d7cbe0962f8c22f7c825a2657e8240c771
+content = 6a90da283ab81971ec892a7f1dc913bb82168c9742aead4c57c6ff046d4d9774
 
 [rg]
 title = ripgrep (rg)
