@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-15 12:12
+date = 2026-12-15 12:13
 abi = 633
 packages = 117
 board = pc
-serial = 132
+serial = 133
 
 [avdemo]
 title = Avalonia
@@ -1206,18 +1206,18 @@ content = 9dcc6ae967cf3770ce2c99171be88fcde48a3415e593ca9e6fbeae8163173869
 
 [koton]
 title = Koton
-version = 1.0.14
+version = 1.0.15
 category = Musique
 author = Korin OS
 summary = Le studio de musique
-size = 2168289
+size = 2169273
 installed = 4245288
-sha256 = 6fdf132caa0d54b0f70110e0375b8f8323276bfaad806e099ac9287ea10aa934
-file = pc/koton-1.0.14.opk
+sha256 = 853574b8326b99d25f23c0bf3af1975c7e651add3b3cc2a6f8d4461ee889c2c1
+file = pc/koton-1.0.15.opk
 needs = llm, abi >= 626
 required = 0
 restart = 0
-content = af65d6406a44e0458aba1473f7f772d5a1c13f74c42040428577c4f40f92fa1b
+content = 48805403085913d98f3ea508d95a3569d1ef5b760e14f7e7f4c4dfc35b9a78fb
 
 [letters]
 title = Letters
