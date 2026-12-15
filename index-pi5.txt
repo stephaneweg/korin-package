@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-15 00:08
+date = 2026-12-15 18:53
 abi = 633
 packages = 165
 board = armpi
-serial = 55
+serial = 56
 
 [gpudemo]
 title = GPU
@@ -1011,18 +1011,18 @@ content = ea8da5aea53793655b6f6c6121471f928169cbe0691520b7789aef54663e1d01
 
 [llm]
 title = llm
-version = 1.0.0
+version = 1.0.1
 category = Développement
 author = Korin OS
 summary = Une réponse d'un modèle de langage (Gemini, Groq, Mistral, Claude, DeepSeek, Grok, OpenAI) en HTTPS, ou un téléchargement : l'aide de Koton, utilisable depuis le shell
-size = 2327310
-installed = 4500184
-sha256 = b65eb05046c8dc2e3d5b58e2ad799be294e136ae201340ae08f003f36513ab46
-file = pi/llm-1.0.0.opk
+size = 2368837
+installed = 4586328
+sha256 = e4ce66366b7c9473a21a9b861b3fb05cd2083a213fed50731e5004d2cd46777d
+file = pi/llm-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 4dd7ba6ebb73e8b2ff03ff09e2b583ddc2908abecd8795881c40674611680261
+content = e5e01675931058e42af7716f7a2de8fd2b47082ffdaf137d6793d5d184974ff4
 
 [rg]
 title = ripgrep (rg)
