@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-17 13:33
+date = 2026-12-17 14:02
 abi = 633
 packages = 117
 board = pc
-serial = 134
+serial = 135
 
 [avdemo]
 title = Avalonia
@@ -831,18 +831,18 @@ content = ba2e800410de12765a9d2b50e701da00489707fc7c2c53436b38a621fef7464d
 
 [budget]
 title = Budget mensuel
-version = 1.0.9
+version = 1.0.10
 category = Bureautique
 author = Korin OS
 summary = Le budget du mois : charges, paiements, chèques repas, dépenses courantes, reste par jour et synchronisation bancaire Enable Banking (les fichiers de l'app Windows)
-size = 2429373
-installed = 6161179
-sha256 = b32eb415f270a6b5c589ff84d086e815220b13108fb04324ff9e5f8de6c9e3e7
-file = pc/budget-1.0.9.opk
+size = 2436112
+installed = 6177745
+sha256 = c65c830de609c9287fbebc9583e98db3e642cffab6ead1e1418ad6ffdbc2a853
+file = pc/budget-1.0.10.opk
 needs = abi >= 626
 required = 0
 restart = 0
-content = e20541bbc874051f092eddb72633738a1bf7e0b01cf0c5851cd80ed4dc217cb7
+content = db29181c37b2026d4a794310050c2c61be87ec91108034a52cd8abf35b53657b
 
 [builder]
 title = PiBuild
