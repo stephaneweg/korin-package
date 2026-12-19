@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-17 23:03
+date = 2026-12-19 19:27
 abi = 633
 packages = 117
 board = pc
-serial = 136
+serial = 137
 
 [avdemo]
 title = Avalonia
@@ -3083,15 +3083,15 @@ content = 5a9f5ca47eaa804456f70c44ce525cc0201e65b547a1455a94b9a16969152838
 
 [cortex]
 title = Cortex
-version = 1.0.4
+version = 1.0.5
 category = Bureautique
 author = Korin OS
 summary = Le second cerveau : une mémoire en notes Markdown partagée entre vous et vos agents (Claude Code, Vibe, claude-acp) : aperçu en direct, liens, graphe, recherche, séances d'agents avec leur briefing, ce qu'ils proposent à relire
-size = 7197385
-installed = 15489798
-sha256 = 54505ca5501d4fad2928c02d551703aa7853581cbc0bd555c1942cc5c7a4b54d
-file = pc/cortex-1.0.4.opk
+size = 7199478
+installed = 15493766
+sha256 = d346a2a8095d62dfa94ee5adf7983ccad4e80dda85e76753fa574a9c6cecdbce
+file = pc/cortex-1.0.5.opk
 needs = pc >= 2026.11.150, abi >= 633
 required = 0
 restart = 0
-content = 4b4b9a637e7e5f8ccd0eb98c7f209c5ebd484b584930aef950a8499f27c3e513
+content = bab27e73e8164e807ff003a8e77f3456ffd8aa49dd098ef7f6c3f9882a8da860
