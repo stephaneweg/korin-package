@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-19 19:33
+date = 2026-12-19 19:34
 abi = 633
 packages = 117
 board = pc
-serial = 138
+serial = 139
 
 [avdemo]
 title = Avalonia
@@ -1566,18 +1566,18 @@ content = b854d90c1a4f25cf02bbed3e147487a5fb44c951660d3d967707e56dcf238c19
 
 [sheet]
 title = Spreadsheet
-version = 1.0.9
+version = 1.0.11
 category = Bureautique
 author = Korin OS
 summary = Le tableur
-size = 647959
-installed = 1287800
-sha256 = 41588e52739496fe74a31b6b8bcc3337a55676603a16de834f4cf8a5e5b25e73
-file = pc/sheet-1.0.9.opk
-needs = abi >= 626
+size = 698353
+installed = 1406992
+sha256 = 2ad828b0fec27e58a9378fc2c1d68cc4cb5ae2fb3d2df9f1637f6f9bf834feb2
+file = pc/sheet-1.0.11.opk
+needs = abi >= 633
 required = 0
 restart = 0
-content = 63639acd292a82a87bfab3691c217a23782298e350c37a8543e3368516ec0009
+content = 078895bf72459eccd6f83a471b47b51c2a9e9593a731ea72bee37be09d2cd8de
 
 [slides]
 title = Slides
