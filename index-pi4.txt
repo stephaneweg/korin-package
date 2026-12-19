@@ -6,7 +6,7 @@ date = 2026-12-19 19:42
 abi = 633
 packages = 165
 board = armpi
-serial = 62
+serial = 63
 
 [gpudemo]
 title = GPU
@@ -2211,18 +2211,18 @@ content = 1d7fca00a3bf1d558265b1a2c2783c6f91a43e195e514acaba55801ea7b1ebcd
 
 [slides]
 title = Slides
-version = 1.0.6
+version = 1.0.7
 category = Bureautique
 author = Korin OS
 summary = Les présentations
-size = 835926
-installed = 1336129
-sha256 = 288e6b00f864375ec97aa9bb545834c513b7eb2493d1687c2ad7353624ae6b30
-file = pi/slides-1.0.6.opk
+size = 886974
+installed = 1428102
+sha256 = cf2266404c7204f5129d44a0208f3d1045c5d43b4e78f53bbd4026200c719da5
+file = pi/slides-1.0.7.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 8be9deda1549589d005d33cc1a71af2937af22882aec05c85d47f90777320d07
+content = 456e8926d59b6f3722ec051b335617bad5b4a557a3b1cb41305af9c065bf2e92
 
 [snake]
 title = Snake
