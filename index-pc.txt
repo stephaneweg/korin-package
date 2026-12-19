@@ -6,7 +6,7 @@ date = 2026-12-19 19:34
 abi = 633
 packages = 117
 board = pc
-serial = 139
+serial = 140
 
 [avdemo]
 title = Avalonia
@@ -1581,18 +1581,18 @@ content = 078895bf72459eccd6f83a471b47b51c2a9e9593a731ea72bee37be09d2cd8de
 
 [slides]
 title = Slides
-version = 1.0.9
+version = 1.0.10
 category = Bureautique
 author = Korin OS
 summary = Les présentations
-size = 882362
-installed = 1463209
-sha256 = cb462d8bac3aa5b261b08c80e0dc5db6d63223e05328957b5c7f33aada758308
-file = pc/slides-1.0.9.opk
-needs = abi >= 626
+size = 926159
+installed = 1571534
+sha256 = 7194e46235a6498590164a278038a7910b697a63dc7995dcfe507b49733fb83d
+file = pc/slides-1.0.10.opk
+needs = abi >= 633
 required = 0
 restart = 0
-content = b6e58d09bd1f8a060b8f6ce039848fc6d114fc10d2fe41fcabc0b6035ebeb51a
+content = 597648743a57d3c58863ed54d5ad93741c0d0c8dfae4342de3c0689f568aa48b
 
 [snake]
 title = Snake
