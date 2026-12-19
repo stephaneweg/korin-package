@@ -6,7 +6,7 @@ date = 2026-12-19 19:42
 abi = 633
 packages = 165
 board = armpi
-serial = 63
+serial = 64
 
 [gpudemo]
 title = GPU
@@ -1221,18 +1221,18 @@ content = 0dc848b4453b57d08ab630334879a23c90756c28aacb7bbe757b47336ada3661
 
 [base]
 title = Base
-version = 1.0.0
+version = 1.0.1
 category = Bureautique
 author = Korin OS
 summary = 
-size = 1129077
-installed = 2011937
-sha256 = 56fa547cf6db2a32c056453157ea17756586a95e7a79b9e0af35bd0112d5c0ef
-file = pi/base-1.0.0.opk
+size = 1162372
+installed = 2069809
+sha256 = 09175329131c768f3880e5c7150c17a1c8931a5920b44e5eca3791aefd92c94e
+file = pi/base-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = ee53c9a7bedcaec4cd1ff4ed0e61242207a0fb290e8a3a884cc823c4d3c24585
+content = bbc0ed874b098fa64b51e19744a976708b8e0625709ea7f55d516802f183de8d
 
 [bubbles]
 title = Bubbles
