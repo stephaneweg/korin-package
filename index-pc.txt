@@ -6,7 +6,7 @@ date = 2026-12-19 19:34
 abi = 633
 packages = 117
 board = pc
-serial = 140
+serial = 141
 
 [avdemo]
 title = Avalonia
@@ -3068,18 +3068,18 @@ content = 69c213d70c26d37a7148b1a3b328147decdb4fa589e7e0cb163e009963071051
 
 [base]
 title = Base
-version = 1.0.0
+version = 1.0.1
 category = Bureautique
 author = Korin OS
 summary = Base de données à la Access sur SQLite : tables, requêtes, formulaires, états (PDF), et publication sur le web par webd (baseweb, FastCGI)
-size = 2273596
-installed = 4405009
-sha256 = 024cdbb6b18da5935c1ed9b686d9c3f6fa235bf846251e96297f8a5453e9681e
-file = pc/base-1.0.0.opk
+size = 2312121
+installed = 4479249
+sha256 = 0515bf44f5831833b65ca0e82d69cff5d9f9c0b0cda62eaacbfdf68553256eff
+file = pc/base-1.0.1.opk
 needs = pc >= 2026.11.150, abi >= 633
 required = 0
 restart = 0
-content = 5a9f5ca47eaa804456f70c44ce525cc0201e65b547a1455a94b9a16969152838
+content = f7ebe1a2a2537d717f3b876ebb9728bc69cf79dc799cab7f299740f10aad7d0b
 
 [cortex]
 title = Cortex
