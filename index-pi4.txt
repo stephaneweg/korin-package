@@ -2,11 +2,11 @@
 [repo]
 model = pi4
 name = korin-packages
-date = 2026-12-19 19:43
+date = 2026-12-19 20:11
 abi = 633
 packages = 165
 board = armpi
-serial = 65
+serial = 66
 
 [gpudemo]
 title = GPU
@@ -385,19 +385,19 @@ content = 1f79607b681f25869cd0cd265b739ec0e18c7a90b77d4003362f7145ed172e2d
 
 [korin-srcs]
 title = Sources du système
-version = 1.0.15
+version = 1.0.16
 category = Développement
 author = Korin OS
 summary = Les sources de Korin OS, assemblables sur place par fasmarm (/src, /t)
-size = 43543650
-installed = 86506475
-sha256 = c4dd12293f92072ffa777d8e9a06c24c69246684d8d0096604c32ade7ac3346d
-file = https://github.com/stephaneweg/KorinOS/releases/download/packages/korin-srcs-1.0.15.opk
+size = 43096116
+installed = 85079240
+sha256 = 2e2cc39e09081900e5bdedc7da6b322036543b9b56fc0cc58cb7462236079724
+file = https://github.com/stephaneweg/KorinOS/releases/download/packages/korin-srcs-1.0.16.opk
 needs = abi >= 633
 required = 0
 restart = 0
 replaces = armpi-src
-content = 62f0a0eadd2b01b6ce16aec4be72daeb72a4b6fb7a78e4e4af511f266e8e96b5
+content = 33cfb95cd8cceb7832d5ea4ab1378d253b2919ee244f5f95ddc9e7cc5d00e9f0
 
 [basic-samples]
 title = Exemples BASIC
