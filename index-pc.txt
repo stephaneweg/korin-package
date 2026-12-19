@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-19 19:38
+date = 2026-12-19 19:39
 abi = 633
 packages = 117
 board = pc
-serial = 143
+serial = 144
 
 [avdemo]
 title = Avalonia
@@ -2918,18 +2918,18 @@ content = 25859740006dda260d35b73399e1ed83c4f42c4414f6aa99a0e15d61d5bdada5
 
 [agent-skills]
 title = Compétences des agents
-version = 1.0.1
+version = 1.0.2
 category = Développement
 author = Korin OS
 summary = Ce que les agents de code (Mistral Vibe, MAI, claude-acp, le copilote de KorinStudio) savent de Korin : les compétences (système, langages, kits, apps, jeux) et leurs consignes
-size = 388746
-installed = 905611
-sha256 = 2571db7049c2c426b7eebbba8dbebdc52fd01616614eeaed9ddb5e83660e687d
-file = pc/agent-skills-1.0.1.opk
+size = 389736
+installed = 907855
+sha256 = 6a067926b77b124ee0629fdce010af8fb4e442455781cf02fa34925ed0ac64ea
+file = pc/agent-skills-1.0.2.opk
 needs = pc, abi >= 629
 required = 0
 restart = 0
-content = 49786fb8be64c43663e8c8f7a050423d41f4d6cc603cb5b82d21b3f212fe1485
+content = f124f815558883e77fbcf51ff2f9e04defccf92d219ca988290b33054d098c3e
 
 [qemu]
 title = QEMU
