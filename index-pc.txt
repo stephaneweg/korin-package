@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-22 22:32
+date = 2026-12-22 23:18
 abi = 633
 packages = 117
 board = pc
-serial = 154
+serial = 155
 
 [avdemo]
 title = Avalonia
@@ -3113,15 +3113,15 @@ content = 566a18785c747bf56ff391d59261b1f517eb027a9a6d8d2cfcb3fa4ceb5e524b
 
 [bluetooth]
 title = Bluetooth
-version = 1.0.0
+version = 1.0.1
 category = Système
 author = Korin OS
 summary = Le Bluetooth LE du PC : le service btd (contrôleurs USB, micrologiciel Intel de l'AX201 compris) et la commande btdev
-size = 561870
-installed = 858045
-sha256 = 0622eff7c2c9a8e3ba87e6f6d1bcd61bb81be770609f15aa7cde8c74990981ed
-file = pc/bluetooth-1.0.0.opk
+size = 562040
+installed = 858365
+sha256 = 04b441e6f01f8567bf017e1f25075ad8909dd805fe8687172d7be3b220eb624b
+file = pc/bluetooth-1.0.1.opk
 needs = pc >= 2026.11.160, abi >= 633
 required = 0
 restart = 0
-content = 96a6d8219ea74178258a8f851987904aa85698160bdf6b57e44fb33eb65bfaeb
+content = 97d9bd32aebd74a8c3765aeaf7ba1aa6c5561cd2eb7ab21ceaaf8aedcb4668f6
