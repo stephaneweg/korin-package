@@ -6,7 +6,7 @@ date = 2026-12-23 22:47
 abi = 633
 packages = 165
 board = armpi
-serial = 87
+serial = 88
 
 [gpudemo]
 title = GPU
@@ -1505,19 +1505,19 @@ restart = 0
 content = 5727af57595f2649290e606368d6c1aa615fe498c728fb9d8fadda48b058d7bb
 
 [folio]
-title = Folio
-version = 1.0.0
-category = Bureautique
+title = folio
+version = 1.0.1
+category = Autres
 author = Korin OS
 summary = Le carnet de notes (carnets, sections, pages libres, indicateurs)
-size = 2461463
-installed = 4624619
-sha256 = 1be8e151be836f3ce18890a7840c402998282e9398784c285d3288da30d54984
-file = pi/folio-1.0.0.opk
+size = 2477641
+installed = 4690755
+sha256 = d4774921b8eebcd9ab44a86f22ee1a761c8fe7d2d2bfa9611a81381d39f60123
+file = pi/folio-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 63a655c2e1c7e957b32424aca4cbbbc13809105f6b9126066a263c1c838b8266
+content = 4372d6ce44213aced7cef9533bab7819d25c78413620e3b293a59bee66b8c4df
 
 [freecell]
 title = FreeCell
