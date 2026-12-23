@@ -6,7 +6,7 @@ date = 2026-12-23 22:45
 abi = 633
 packages = 117
 board = pc
-serial = 172
+serial = 173
 
 [avdemo]
 title = Avalonia
@@ -1565,19 +1565,19 @@ restart = 0
 content = b854d90c1a4f25cf02bbed3e147487a5fb44c951660d3d967707e56dcf238c19
 
 [sheet]
-title = Spreadsheet
-version = 1.0.11
-category = Bureautique
+title = sheet
+version = 1.0.12
+category = Autres
 author = Korin OS
 summary = Le tableur
-size = 698353
+size = 700372
 installed = 1406992
-sha256 = 2ad828b0fec27e58a9378fc2c1d68cc4cb5ae2fb3d2df9f1637f6f9bf834feb2
-file = pc/sheet-1.0.11.opk
+sha256 = 81cc9627c3d93c43d4694caa2c4247388e319fbcd729c1cc1c126615e95e960b
+file = pc/sheet-1.0.12.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 078895bf72459eccd6f83a471b47b51c2a9e9593a731ea72bee37be09d2cd8de
+content = 0e0200007801377e4a42f0af7782cf250b5a00a21bbeada840ebf51a94bb2971
 
 [slides]
 title = Slides
