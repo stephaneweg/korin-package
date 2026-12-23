@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-23 22:50
+date = 2026-12-23 23:08
 abi = 633
 packages = 117
 board = pc
-serial = 183
+serial = 184
 
 [avdemo]
 title = Avalonia
@@ -3143,15 +3143,15 @@ content = 6a462f93885ca757ff2c1335bb906715ce7fe5c1efdb8e3619461a3d9f75f4e0
 
 [manuscript]
 title = Manuscrit
-version = 1.4.1
+version = 1.5.0
 category = Bureautique
 author = Korin OS
 summary = L'atelier du roman : le plan, le texte par scènes, l'import de fichiers Markdown ou texte, et un copilote (Claude Code) qui lit le manuscrit, le relit et modifie les passages qu'on lui désigne
-size = 1116682
-installed = 2348093
-sha256 = 5d80f6f26667339f47ffd9d00c5a4a595e09f03e140f6bbc81fe96332cfbeb28
-file = pc/manuscript-1.4.1.opk
+size = 1172948
+installed = 2465728
+sha256 = a7699d1c9df53a5f22caed5f0f9b6dbcaa5ba81697e63cf78a23ac197f8a7fa0
+file = pc/manuscript-1.5.0.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 4a4cf4d438ccdad22cfc998b40a33bb0b4d9efd3b079a2b89350fa7b145b348b
+content = 47e137ac9f6e4545b6df6183964f435eaba8336cff298ad6724dfe7a374da249
