@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-23 13:19
+date = 2026-12-23 13:20
 abi = 633
 packages = 165
 board = armpi
-serial = 78
+serial = 79
 
 [gpudemo]
 title = GPU
@@ -1101,18 +1101,18 @@ content = 7b0c570e9b1b46c2c55ce62d2a6552981e4050609604dfb3475f2078fff14e3d
 
 [armpi]
 title = Système Korin OS
-version = 2026.11.66
+version = 2026.11.67
 category = Système
 author = Korin OS
 summary = Le noyau, les services, les kits, Elegant, les commandes de /bin et les apps de base
-size = 30429308
+size = 30429351
 installed = 92563071
-sha256 = d1c05bbb36d0755858871208e49d65a45a1da922fdf1a85c86d181f78076d978
-file = pi/armpi-2026.11.66.opk
+sha256 = e374e5fb80de43625d037f6e13af589a445e2e655d86bad802e82d19725d6b37
+file = pi/armpi-2026.11.67.opk
 needs = 
 required = 1
 restart = 1
-content = aef7c7c52eace9a0240b153f25a949f80bd1dd8fe62a9b901456e6bafd9a5d72
+content = 6e1294010514b3d9b6b455beca711224891cb4ccb27f16da9133c3046b807b6d
 
 [2048]
 title = 2048
