@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-23 22:48
+date = 2026-12-23 22:49
 abi = 633
 packages = 117
 board = pc
-serial = 181
+serial = 182
 
 [avdemo]
 title = Avalonia
@@ -1400,19 +1400,19 @@ restart = 0
 content = 7bc65be07a91189ef394cedd24b9192fb71c69ce13379d8e19f111c1ca0adfaf
 
 [pdf]
-title = PDF Viewer
-version = 1.0.7
-category = Bureautique
+title = pdf
+version = 1.0.8
+category = Autres
 author = Korin OS
 summary = Le lecteur de PDF
-size = 2736542
+size = 2730223
 installed = 4732468
-sha256 = 873f293ccf53e15dedefb4cff60f71471781b358b47e3ede31e988a9eeaa27f5
-file = pc/pdf-1.0.7.opk
+sha256 = c298a0041fbfe678efdb05db690fde56de5a47321913ac5175a9b0ca732f7b6a
+file = pc/pdf-1.0.8.opk
 needs = abi >= 626
 required = 0
 restart = 0
-content = 4930b692ca16a0d89d0ba5a3cb43df189e897f9d20e239943f2ac2ed6dfd3ed8
+content = dd73f22fc5ed7ecec32130f63cd49013125fd10c87f740ef91d67ef5f2e30178
 
 [photos]
 title = Photos
