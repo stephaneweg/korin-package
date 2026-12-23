@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-23 22:46
+date = 2026-12-23 22:47
 abi = 633
 packages = 117
 board = pc
-serial = 176
+serial = 177
 
 [avdemo]
 title = Avalonia
@@ -2977,19 +2977,19 @@ restart = 0
 content = 8f931f8ca96c40f4b9a4bd7b954e0dc0a5a6bcec0c235d1b1c7ab6fa9d1d3377
 
 [folio]
-title = Folio
-version = 1.0.3
-category = Bureautique
+title = folio
+version = 1.0.4
+category = Autres
 author = Korin OS
 summary = Le carnet de notes (carnets, sections, pages libres, indicateurs)
-size = 2308939
-installed = 5785491
-sha256 = 2d9db16765ac3ac27309bcc9708b8a089f1fdfd2551dd27af766f51e1fe100d3
-file = pc/folio-1.0.3.opk
+size = 2325116
+installed = 5851627
+sha256 = caa37f7d3c03f0ec848fb4139e596734c7b66caf181b60453aca54e150f2bc7a
+file = pc/folio-1.0.4.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 8b6508b271c3323e53d05fd235d3c11e4e12dd14b5f6c8e9f4b0337f0b609a1a
+content = 4f965ac405ebdf53ce259f93f5d6863cf6c3293dfb455d5a57a4ed87aa5310ac
 
 [n3dsemu]
 title = Nintendo 3DS
