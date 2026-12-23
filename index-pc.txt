@@ -6,7 +6,7 @@ date = 2026-12-23 22:23
 abi = 633
 packages = 117
 board = pc
-serial = 168
+serial = 169
 
 [avdemo]
 title = Avalonia
@@ -636,18 +636,18 @@ content = 1096fe67d96ab6bbd46bb945d19d4c2926db2a381127759a0841a0c755f502e2
 
 [webstudio]
 title = WebStudio
-version = 1.1.5
+version = 2.0.0
 category = Développement
 author = Korin OS
-summary = L'outil de développement web : un site est un dossier, le serveur de Korin le sert, F5 l'ouvre dans Jet
-size = 159128
-installed = 328818
-sha256 = c1c24bbb7a9f3232dd2cc5b06d20ef67bbd14a313bc54f749fbc07eda4f74c07
-file = pc/webstudio-1.1.5.opk
-needs = webd, abi >= 626
+summary = Des sites web, de l'éditeur au serveur : modèles, éditeur qui complète et corrige, serveur local, bases SQLite, rapports, publication par FTP et git
+size = 3772990
+installed = 8811386
+sha256 = 62adc35bfcab7665b38b04ee1564e1d5de3d4a789a59c43a9d968b2eeaf9263a
+file = pc/webstudio-2.0.0.opk
+needs = webd, abi >= 633
 required = 0
 restart = 0
-content = 81f980619054cbc077bbbf0129dedaa67b3ecca45c049ab50a1e5046bcef3d87
+content = 94b957d4ab75ad37bbad98a5f04b4ed85252f75e439cdd0b5566878d1079bb26
 
 [godot-templates]
 title = Modèles d'export de Godot
