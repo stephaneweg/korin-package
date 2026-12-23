@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-23 22:24
+date = 2026-12-23 22:44
 abi = 633
 packages = 117
 board = pc
-serial = 170
+serial = 171
 
 [avdemo]
 title = Avalonia
@@ -621,18 +621,18 @@ content = 93902cc75915e47da602b2e51b28a78a8277a9cd59fbbce22c3262092bab3050
 
 [webstudio-templates]
 title = Modèles de sites (WebStudio)
-version = 3.0.1
+version = 3.1.0
 category = Développement
 author = Korin OS
 summary = Douze thèmes de sites pour Nouveau site de WebStudio, avec polices, photos, textures et plusieurs palettes de couleurs : carnet de voyage, ardoise, chambre noire, aquarelle, gazette, atelier, logiciel, artisan, projet libre, scène, CV, documentation
-size = 22763620
-installed = 23261084
-sha256 = e732e8fd9469458adc90cd1350ec4a14689046b158d05c73a04e92df64076c13
-file = https://github.com/stephaneweg/KorinOS/releases/download/packages/pc-webstudio-templates-3.0.1.opk
-needs = webstudio, abi >= 626
+size = 24091787
+installed = 24592914
+sha256 = bf97a6f6cb9a2299ef0a097926a2e03e748a38ea2d9fb983b0ad11b11e44c965
+file = https://github.com/stephaneweg/KorinOS/releases/download/packages/pc-webstudio-templates-3.1.0.opk
+needs = webstudio, abi >= 598
 required = 0
 restart = 0
-content = 1096fe67d96ab6bbd46bb945d19d4c2926db2a381127759a0841a0c755f502e2
+content = 624f859a6e077d155d862dd419ad88bb10304aa8cec559ec0225acbbc502ffb3
 
 [webstudio]
 title = WebStudio
