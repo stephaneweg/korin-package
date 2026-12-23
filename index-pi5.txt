@@ -6,7 +6,7 @@ date = 2026-12-23 22:49
 abi = 633
 packages = 165
 board = armpi
-serial = 93
+serial = 94
 
 [gpudemo]
 title = GPU
@@ -2000,19 +2000,19 @@ restart = 0
 content = 797f597102d3f31c6bebc026eb9e50b90577866671dfcb74ecd00b55a0772d27
 
 [pdf]
-title = PDF Viewer
-version = 1.0.6
-category = Bureautique
+title = pdf
+version = 1.0.7
+category = Autres
 author = Korin OS
 summary = Le lecteur de PDF
-size = 2512324
+size = 2518674
 installed = 4125940
-sha256 = 20112cc7d19400d181af8ab65425442b608df69d38e6d631b5a5e70c6145a550
-file = pi/pdf-1.0.6.opk
+sha256 = dcf91568850372646ab79b042691442e7cffef4df6124dc597ff8d7b94d79da2
+file = pi/pdf-1.0.7.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 7a28d45d8316e4bbd0b7e9c8aa4b861b3827aad7beb3dfcabe865ecc28273109
+content = 8797025373edbd9750fc011ebd634c6d2583014391e33420a6127a49aefe2ce1
 
 [photos]
 title = Photos
