@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-23 22:45
+date = 2026-12-23 22:46
 abi = 633
 packages = 117
 board = pc
-serial = 173
+serial = 174
 
 [avdemo]
 title = Avalonia
@@ -1580,19 +1580,19 @@ restart = 0
 content = 0e0200007801377e4a42f0af7782cf250b5a00a21bbeada840ebf51a94bb2971
 
 [slides]
-title = Slides
-version = 1.0.10
-category = Bureautique
+title = slides
+version = 1.0.11
+category = Autres
 author = Korin OS
 summary = Les présentations
-size = 926159
+size = 931571
 installed = 1571534
-sha256 = 7194e46235a6498590164a278038a7910b697a63dc7995dcfe507b49733fb83d
-file = pc/slides-1.0.10.opk
+sha256 = 0765afd90da3ca8d391dccf312ec4292bea0ff1d9778a1f42240eca3968f053d
+file = pc/slides-1.0.11.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 597648743a57d3c58863ed54d5ad93741c0d0c8dfae4342de3c0689f568aa48b
+content = e50101612a2d782e38f46b56bfa68d85821f2a1c7e3f895090920ffb6d5446c7
 
 [snake]
 title = Snake
