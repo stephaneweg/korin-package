@@ -2,11 +2,11 @@
 [repo]
 model = pi4
 name = korin-packages
-date = 2026-12-23 22:48
+date = 2026-12-23 22:49
 abi = 633
 packages = 165
 board = armpi
-serial = 91
+serial = 92
 
 [gpudemo]
 title = GPU
@@ -1430,19 +1430,19 @@ restart = 0
 content = 9b2d7f686f9b6d42ec4cc8e9d31438d81ff1479abaee7c2fdeb1427e0ab61dce
 
 [diagram]
-title = Diagram
-version = 1.0.0
-category = Bureautique
+title = diagram
+version = 1.0.1
+category = Autres
 author = Korin OS
 summary = Les diagrammes (organigrammes, logigrammes, schémas
-size = 289238
-installed = 525795
-sha256 = 6999ade80c2bf38718aab3d497bde4dc883ed34316cb9f9ac6297e612c6a0196
-file = pi/diagram-1.0.0.opk
+size = 304173
+installed = 591931
+sha256 = 494dd4f99ed71372d39fe441937ae6b4317ab8985b2dd627c54aa3184f4921e3
+file = pi/diagram-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = bcad4d88762d23f315000d9ce74de2b774499fe6de72792c7a2115da037e87f7
+content = c7dd39b37f4e6785c46a9ecdce0701ec46baa149d323110ad8b3951ee3d19441
 
 [disks]
 title = Disques
