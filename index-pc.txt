@@ -6,7 +6,7 @@ date = 2026-12-23 13:19
 abi = 633
 packages = 117
 board = pc
-serial = 162
+serial = 163
 
 [avdemo]
 title = Avalonia
@@ -3128,18 +3128,18 @@ content = 97d9bd32aebd74a8c3765aeaf7ba1aa6c5561cd2eb7ab21ceaaf8aedcb4668f6
 
 [musicmachine]
 title = MusicMachine
-version = 1.0.1
+version = 1.1.0
 category = Musique
 author = Korin OS
 summary = Regarder un morceau en images : un point suit chaque voix, avance et pulse en rythme, sa hauteur suit les notes, pour les morceaux MIDI, FM Song (FM Tracker) et Koton
-size = 320839
-installed = 672804
-sha256 = 92066ab403d2d21d9ed4428096e1564286573e07df70b5f953b005ce946aa971
-file = pc/musicmachine-1.0.1.opk
+size = 329066
+installed = 689289
+sha256 = ef1b9c390858d153e83b4f3045b29f09f8aa90306cd6b5691a03a27e9ca96e21
+file = pc/musicmachine-1.1.0.opk
 needs = soundfonts, abi >= 633
 required = 0
 restart = 0
-content = 857a0d7977cfff208db21f8aed2d737a651fc2d97a64fecfc7d274f471b16170
+content = 6a462f93885ca757ff2c1335bb906715ce7fe5c1efdb8e3619461a3d9f75f4e0
 
 [manuscript]
 title = Manuscrit
