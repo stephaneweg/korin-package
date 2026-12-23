@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-23 22:45
+date = 2026-12-23 22:46
 abi = 633
 packages = 165
 board = armpi
-serial = 84
+serial = 85
 
 [gpudemo]
 title = GPU
@@ -2210,19 +2210,19 @@ restart = 0
 content = 071d4726c3d0e39d7f800cbac4b9ecdba513477036e72428831620aecc2307a7
 
 [slides]
-title = Slides
-version = 1.0.7
-category = Bureautique
+title = slides
+version = 1.0.8
+category = Autres
 author = Korin OS
 summary = Les présentations
-size = 886974
+size = 892386
 installed = 1428102
-sha256 = cf2266404c7204f5129d44a0208f3d1045c5d43b4e78f53bbd4026200c719da5
-file = pi/slides-1.0.7.opk
+sha256 = 5b998c321db10b4640bb3d3688d4eec689edaf9d9adf912c060ad1117c2ed8e1
+file = pi/slides-1.0.8.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 456e8926d59b6f3722ec051b335617bad5b4a557a3b1cb41305af9c065bf2e92
+content = 8151bd72b5c7f6c066bf1e184007ee6fd753c95e87c1c5e4e5cc03f2a01ba4ba
 
 [snake]
 title = Snake
