@@ -6,7 +6,7 @@ date = 2026-12-23 22:46
 abi = 633
 packages = 117
 board = pc
-serial = 175
+serial = 176
 
 [avdemo]
 title = Avalonia
@@ -1355,19 +1355,19 @@ restart = 0
 content = 52550276bc8003f56a7eac40b5f9c15cd58414090a8cfeb4d8159cdf397da570
 
 [notes]
-title = Notes
-version = 1.0.15
-category = Bureautique
+title = notes
+version = 1.0.16
+category = Autres
 author = Korin OS
 summary = Les notes
-size = 188520
+size = 179773
 installed = 398780
-sha256 = 71157294c83dfb1c978b014e4e2a1849ba9e772905c745ad1aecd25f15a8f485
-file = pc/notes-1.0.15.opk
+sha256 = 73eb9818079aafbea279fda043175f9c7e9e931cb689f21f68ab27797d9dda3d
+file = pc/notes-1.0.16.opk
 needs = abi >= 626
 required = 0
 restart = 0
-content = 774ba6d1bd118034c19e3267b6d4bbea567682195fd65a368b7283817e2464e2
+content = 518a96b9463569fdf9c1c4631db7e95ec82aec2eab39a8bef2ec00f6183c14cd
 
 [paint]
 title = Dessin
