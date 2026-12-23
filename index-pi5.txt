@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-23 13:20
+date = 2026-12-23 14:07
 abi = 633
 packages = 165
 board = armpi
-serial = 79
+serial = 80
 
 [gpudemo]
 title = GPU
@@ -2541,15 +2541,15 @@ content = 7ac5c2445f68a059e5046f0e5129b1b9648172504426d79bc2cd31bd8d6777f4
 
 [manuscript]
 title = Manuscrit
-version = 1.2.0
+version = 1.3.0
 category = Bureautique
 author = Korin OS
 summary = L'atelier du roman : le plan, le texte par scènes, l'import de fichiers Markdown ou texte, et un copilote (Claude Code) qui lit le manuscrit, le relit et modifie les passages qu'on lui désigne
-size = 936820
-installed = 1936700
-sha256 = c0f5d1a310ad76da0d3a2142cca2f839e4e036f86b20249f2cbafe0de8200901
-file = pi/manuscript-1.2.0.opk
+size = 964601
+installed = 1983410
+sha256 = 3c932057fef55d8884aa717ca10f3b30be03b2147a7c6e91ba1a184ed3e6cd89
+file = pi/manuscript-1.3.0.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 41fef5b174b373596710deb92df594430122aaaa35495e3eb89db0553dc9d0a9
+content = 2d5579621135e2c0922e7a4ceef816ee69ab478aba960d177456d12826f19716
