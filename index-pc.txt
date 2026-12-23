@@ -6,7 +6,7 @@ date = 2026-12-23 22:48
 abi = 633
 packages = 117
 board = pc
-serial = 180
+serial = 181
 
 [avdemo]
 title = Avalonia
@@ -3022,19 +3022,19 @@ restart = 0
 content = 9e2e1a7350e0233bca60ac460df58516dc1406154d1920122b9693e8d09088c0
 
 [diagram]
-title = Diagram
-version = 1.0.0
-category = Bureautique
+title = diagram
+version = 1.0.1
+category = Autres
 author = Korin OS
 summary = Les diagrammes (organigrammes, logigrammes, schémas
-size = 317169
-installed = 632379
-sha256 = 61d8e750a31ae526e36eb4bae0e382073dee1ff8507c524b0612aead448028d8
-file = pc/diagram-1.0.0.opk
+size = 332106
+installed = 698515
+sha256 = eb874444eb0c0161ae417222d9867fb6b4137fe5f1ba953cb7ba62ea804a50f9
+file = pc/diagram-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 908d0ba0da1297dbe825b60b5192a1838d782e52ca8da2bce1206f2a3cb5fe84
+content = 119d514beb4da9dcd327c956dc9c1e43f408af8e879f6a73f20d0528ac629884
 
 [vkkitnv]
 title = Vulkan sur la NVIDIA (NVK)
