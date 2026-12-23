@@ -6,7 +6,7 @@ date = 2026-12-23 22:46
 abi = 633
 packages = 165
 board = armpi
-serial = 85
+serial = 86
 
 [gpudemo]
 title = GPU
@@ -1295,19 +1295,19 @@ restart = 0
 content = c2636aa5ab665174719c2f28e3cbb2a34af9e760849b947ed836c7ce4c9eb809
 
 [calendar]
-title = Calendrier
-version = 1.0.9
-category = Bureautique
+title = calendar
+version = 1.0.10
+category = Autres
 author = Korin OS
 summary = L'agenda d'Onyx
-size = 183488
+size = 187057
 installed = 408574
-sha256 = b2030a3bc0e692a37996b1542cd85af70a9f458b89416570f61a148a604c5849
-file = pi/calendar-1.0.9.opk
+sha256 = 97683f57c2bf8fd015c530b85cbfcf6a841c7ca9291b8d75ca2562992967d3ee
+file = pi/calendar-1.0.10.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 5b38bcd9f00aec34a728890aa77a8170114b28a66fb95c2d69b69d8a48b017a2
+content = a747f65213e03a9031c0beaead76a810af4cd2bee4f2e29e3a1dae8a932435fd
 
 [cardfile]
 title = Cardfile
