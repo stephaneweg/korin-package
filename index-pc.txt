@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-23 22:44
+date = 2026-12-23 22:45
 abi = 633
 packages = 117
 board = pc
-serial = 171
+serial = 172
 
 [avdemo]
 title = Avalonia
@@ -1220,19 +1220,19 @@ restart = 0
 content = 38dae3f816399e208f91bf621b4afd1ce6a774eadeb5bdae97b0e358d9065985
 
 [letters]
-title = Letters
-version = 1.0.14
-category = Bureautique
+title = letters
+version = 1.0.15
+category = Autres
 author = Korin OS
 summary = Le traitement de texte
-size = 555074
+size = 561402
 installed = 1112733
-sha256 = 5c13bb00a810bd761e00215140f53929e483bca509756042eee406a4ef9ca821
-file = pc/letters-1.0.14.opk
+sha256 = 3a8cbe6c82f5fd16df62e9a017fbab66f4d37a5c691b6d8b4107e9c73dbd2626
+file = pc/letters-1.0.15.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 57db402304fd090d4ef61a89dd5b07c20d6f229417803cf108f4773ea5092caf
+content = bc0ab88aa1c71bcbe14b3ce04187cec33f3e25a5e90e9f88745894bc7969b1d6
 
 [mail]
 title = Mail
