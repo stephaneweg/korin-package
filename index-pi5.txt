@@ -6,7 +6,7 @@ date = 2026-12-23 22:45
 abi = 633
 packages = 165
 board = armpi
-serial = 83
+serial = 84
 
 [gpudemo]
 title = GPU
@@ -2195,19 +2195,19 @@ restart = 0
 content = e82c12f28e93774a28fc142d48aee46a0d5010d3501dc6271bc7213963de1768
 
 [sheet]
-title = Spreadsheet
-version = 1.0.7
-category = Bureautique
+title = sheet
+version = 1.0.8
+category = Autres
 author = Korin OS
 summary = Le tableur
-size = 654253
+size = 656273
 installed = 1251256
-sha256 = 541b7c7b94626a8e9dcf5c45f27b40a4dbee81ab41e421b473351cdcb3bcc4c3
-file = pi/sheet-1.0.7.opk
+sha256 = 1e2b8325eb4a6fdde43454caaaa404e4d9405f4abd644702c1a1656247fa9e5d
+file = pi/sheet-1.0.8.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 1d7fca00a3bf1d558265b1a2c2783c6f91a43e195e514acaba55801ea7b1ebcd
+content = 071d4726c3d0e39d7f800cbac4b9ecdba513477036e72428831620aecc2307a7
 
 [slides]
 title = Slides
