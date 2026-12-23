@@ -6,7 +6,7 @@ date = 2026-12-23 22:47
 abi = 633
 packages = 117
 board = pc
-serial = 177
+serial = 178
 
 [avdemo]
 title = Avalonia
@@ -890,19 +890,19 @@ restart = 0
 content = 4c31c36bd87796fc4a9e247c96049b2e4ddfc38a929de42138b5ae7da6ec9ccd
 
 [cardfile]
-title = Cardfile
-version = 1.0.9
-category = Bureautique
+title = cardfile
+version = 1.0.10
+category = Autres
 author = Korin OS
 summary = La base de données d'Onyx
-size = 217229
+size = 209630
 installed = 452237
-sha256 = d20c75ef243a2ada80ab22c49f32a222469610e4b68a4c417912424e9db0d338
-file = pc/cardfile-1.0.9.opk
+sha256 = bd3a4bfb643899892d1a30bc59326b72a51d531f550abb301a261f34ba5f5563
+file = pc/cardfile-1.0.10.opk
 needs = abi >= 626
 required = 0
 restart = 0
-content = ed150dbbf5a9977c7c80310d013f412c9513feca24acf9a355caa91abbabbb69
+content = 0f31ef5f9c336195777b0707681cffbf405a4d326cf5f0d4d183186abb0a2333
 
 [circuits]
 title = Circuits
