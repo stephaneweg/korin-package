@@ -6,7 +6,7 @@ date = 2026-12-23 13:19
 abi = 633
 packages = 165
 board = armpi
-serial = 77
+serial = 78
 
 [gpudemo]
 title = GPU
@@ -2526,18 +2526,18 @@ content = ca7bdf6d0ea2d998d7186860db81ea10b1240b51926092882504da67f46a393b
 
 [musicmachine]
 title = MusicMachine
-version = 1.0.0
+version = 1.1.0
 category = Musique
 author = Korin OS
 summary = Regarder un morceau en images : un point suit chaque voix, avance et pulse en rythme, sa hauteur suit les notes, pour les morceaux MIDI, FM Song (FM Tracker) et Koton
-size = 302902
-installed = 586700
-sha256 = 57956c24b49c262e5a0d2e3fbedbe1f38302406af672a759cc185d7197e1a0ae
-file = pi/musicmachine-1.0.0.opk
+size = 307779
+installed = 594993
+sha256 = 4f912fbc97a11a4eddd0948409c8f4adcedae15e8b93324c417abc032ff8a1b5
+file = pi/musicmachine-1.1.0.opk
 needs = soundfonts, abi >= 633
 required = 0
 restart = 0
-content = 229365b670c39eb411c43f8db26c11956f5d622725a4065e0bc5e64768e66826
+content = 7ac5c2445f68a059e5046f0e5129b1b9648172504426d79bc2cd31bd8d6777f4
 
 [manuscript]
 title = Manuscrit
