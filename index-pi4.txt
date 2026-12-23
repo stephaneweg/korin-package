@@ -2,11 +2,11 @@
 [repo]
 model = pi4
 name = korin-packages
-date = 2026-12-23 22:46
+date = 2026-12-23 22:47
 abi = 633
 packages = 165
 board = armpi
-serial = 86
+serial = 87
 
 [gpudemo]
 title = GPU
@@ -1955,19 +1955,19 @@ restart = 0
 content = c04a47654aa70f074f3a434909e192ffdf3a0928693e68f82b70ac6a043cf2a1
 
 [notes]
-title = Notes
-version = 1.0.9
-category = Bureautique
+title = notes
+version = 1.0.10
+category = Autres
 author = Korin OS
 summary = Les notes
-size = 165761
+size = 169964
 installed = 407012
-sha256 = 4cc23b30eba36e3250b928f5997d0099e72c9b79fc6f87c046118c468338e4d9
-file = pi/notes-1.0.9.opk
+sha256 = e46a5be5d82f7021269b7bfc32b18d0c9778217af5cb3225000fb9b416bc688d
+file = pi/notes-1.0.10.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = c39e485c58f4db378c938f2020b323b7ecb72cb04c7915edf52cc88c6a38c224
+content = 067b682593cd9f45af901f7510ae74f9568857ff890129a208b9b560c209074c
 
 [paint]
 title = Dessin
