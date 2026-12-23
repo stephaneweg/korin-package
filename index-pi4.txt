@@ -2,11 +2,11 @@
 [repo]
 model = pi4
 name = korin-packages
-date = 2026-12-23 22:24
+date = 2026-12-23 22:45
 abi = 633
 packages = 165
 board = armpi
-serial = 82
+serial = 83
 
 [gpudemo]
 title = GPU
@@ -1760,19 +1760,19 @@ restart = 0
 content = 6a24f600e216718071f1e4b5861cf18e6d64313668c240c0570e7874e187bc9e
 
 [letters]
-title = Letters
-version = 1.0.7
-category = Bureautique
+title = letters
+version = 1.0.8
+category = Autres
 author = Korin OS
 summary = Le traitement de texte
-size = 529767
+size = 536097
 installed = 989781
-sha256 = f0149b34551901a7a4b96b2229dec1d4b238c4b13f0a7b2581a6fecdee22991a
-file = pi/letters-1.0.7.opk
+sha256 = 9eb57dc0c380b62fc4dc66be682edd0c3f9c3de8b7dcd700d3b09271df8fcab9
+file = pi/letters-1.0.8.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = b8a9852723e24ec6ddfbe8217a84deffd6d87854cc86890ad2d3dc6d3f9d361f
+content = 43e82e5c2e07fff7c6db01053300b86b128649c5de5d685130c550e73ba616d5
 
 [mai]
 title = MAI
