@@ -6,7 +6,7 @@ date = 2026-12-23 22:49
 abi = 633
 packages = 165
 board = armpi
-serial = 92
+serial = 93
 
 [gpudemo]
 title = GPU
@@ -1370,19 +1370,19 @@ restart = 0
 content = 571bb73cf9513b6477150e994c6e5cf9091f4b66fc2e65360e28b67280ca5154
 
 [cortex]
-title = Cortex
-version = 1.0.0
-category = Bureautique
+title = cortex
+version = 1.0.1
+category = Autres
 author = Korin OS
 summary = 
-size = 4887772
+size = 4883948
 installed = 10217191
-sha256 = 1b35c85bb04b699a8da8210446f60c85e0c6c22dbe649d3f3221bfdadb52d856
-file = pi/cortex-1.0.0.opk
+sha256 = 4a541e44c6966b8b6c43d8c828150b63d81e751be5e6fd1228c1ac8ef06e3340
+file = pi/cortex-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = c11f6c29391067d88d4a9c5bb4c80c2cd5e7e9230fb71fde6ada80076c301485
+content = ae906922f0686e98378bdf982b057a768d2a9c790a4623570119824ab724fc24
 
 [cosmozoom]
 title = Cosmo Zoom!
