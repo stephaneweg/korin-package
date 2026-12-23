@@ -6,7 +6,7 @@ date = 2026-12-23 22:47
 abi = 633
 packages = 165
 board = armpi
-serial = 88
+serial = 89
 
 [gpudemo]
 title = GPU
@@ -1310,19 +1310,19 @@ restart = 0
 content = a747f65213e03a9031c0beaead76a810af4cd2bee4f2e29e3a1dae8a932435fd
 
 [cardfile]
-title = Cardfile
-version = 1.0.6
-category = Bureautique
+title = cardfile
+version = 1.0.7
+category = Autres
 author = Korin OS
 summary = La base de données d'Onyx
-size = 202814
+size = 202667
 installed = 411245
-sha256 = 0a8a2872c26e03f80d0c7a6cc8b5a83829480575306a1f808753f88a9a5e32ce
-file = pi/cardfile-1.0.6.opk
+sha256 = 751a17dbf417f4a53f3ee08e28541a74559a4551d10fa5b089a39423a8a115c3
+file = pi/cardfile-1.0.7.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 3b4b1b148b08e5f1ab6909debbb02deefd1ff560dc541cf0911a1ade35b7ee66
+content = 57661489acbd3ce6dc8b651c0f49226145fb12615e63ef5f10342ac2ba846920
 
 [circuits]
 title = Circuits
