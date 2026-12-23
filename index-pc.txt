@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-23 01:27
+date = 2026-12-23 01:46
 abi = 633
 packages = 117
 board = pc
-serial = 157
+serial = 158
 
 [avdemo]
 title = Avalonia
@@ -3128,15 +3128,15 @@ content = 97d9bd32aebd74a8c3765aeaf7ba1aa6c5561cd2eb7ab21ceaaf8aedcb4668f6
 
 [musicmachine]
 title = MusicMachine
-version = 1.0.0
+version = 1.0.1
 category = Musique
 author = Korin OS
-summary = Regarder un morceau en images : un point suit chaque voix, avance et pulse en rythme, sa hauteur suit les notes
-size = 320753
+summary = Regarder un morceau en images : un point suit chaque voix, avance et pulse en rythme, sa hauteur suit les notes, pour les morceaux MIDI, FM Song (FM Tracker) et Koton
+size = 320839
 installed = 672804
-sha256 = e636eb1505f7c4559ab0600fa3e48c6812519fdf54754ecc73c3704d5e4e3d15
-file = pc/musicmachine-1.0.0.opk
+sha256 = 92066ab403d2d21d9ed4428096e1564286573e07df70b5f953b005ce946aa971
+file = pc/musicmachine-1.0.1.opk
 needs = soundfonts, abi >= 633
 required = 0
 restart = 0
-content = b747e87cc965c5923aa03898174591726a728fb5f4d9e86ed10fd7351b7b24f1
+content = 857a0d7977cfff208db21f8aed2d737a651fc2d97a64fecfc7d274f471b16170
