@@ -2,11 +2,11 @@
 [repo]
 model = pi5
 name = korin-packages
-date = 2026-12-23 22:47
+date = 2026-12-23 22:48
 abi = 633
 packages = 165
 board = armpi
-serial = 89
+serial = 90
 
 [gpudemo]
 title = GPU
@@ -1250,19 +1250,19 @@ restart = 0
 content = d15995f64bdaa917cd09eef6dd533eb073ebc210f12e4c26bda1a898cb26b7a3
 
 [budget]
-title = Budget mensuel
-version = 1.0.5
-category = Bureautique
+title = budget
+version = 1.0.7
+category = Autres
 author = Korin OS
 summary = Le budget du mois : charges, paiements, chèques repas, dépenses courantes, reste par jour et synchronisation bancaire Enable Banking (les fichiers de l'app Windows)
-size = 2528929
+size = 2528359
 installed = 4917256
-sha256 = bd76c932f3e854112aae2b8543536b0bf364777883980e623a25234dcb543cf5
-file = pi/budget-1.0.5.opk
+sha256 = f32b745e7561f8ed4336a292a4c1963f34ce867de7d749603b2e494576101005
+file = pi/budget-1.0.7.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = dadfc6529b057ecbe86e9cfd82c2cad4b97e71482de6a58182709b2ab4d2a2a6
+content = 94e57bb8310957de53789e2bc2b637dafd86af03eb6381802fbca396e23c5fe9
 
 [builder]
 title = PiBuild
