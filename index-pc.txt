@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-24 02:33
+date = 2026-12-24 02:37
 abi = 633
 packages = 117
 board = pc
-serial = 185
+serial = 186
 
 [avdemo]
 title = Avalonia
@@ -116,18 +116,18 @@ content = 5dbdcd50fcea186f20f494edb60ef2a5166a33fcc564f8c350daa4c3f8b9c766
 
 [jet]
 title = Jet
-version = 1.4.23
+version = 1.4.24
 category = Internet
 author = Korin OS
 summary = Le navigateur, sur WebKit
-size = 56070067
-installed = 140225296
-sha256 = 03846d9a7b1bab3befd8b12269d1fd86d244e5196411ad5826b95b13af517957
-file = https://github.com/stephaneweg/KorinOS/releases/download/packages/pc-jet-1.4.23.opk
+size = 56092066
+installed = 140159760
+sha256 = 335f1b2d48a4d14a0fba292c26534db45c87ec516db59348f05bc0528bc26632
+file = https://github.com/stephaneweg/KorinOS/releases/download/packages/pc-jet-1.4.24.opk
 needs = pc >= 2026.11.120, abi >= 629
 required = 0
 restart = 0
-content = 1f6ec4443a3f8a6917b48631a2c6f1d7228d099436a104c8149f068e4a48bb8a
+content = a44c37577016e7f9296ff5b170c9fa278154db802999c6a1f937202693ea14b8
 
 [spotify]
 title = Spotify
