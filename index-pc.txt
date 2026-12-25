@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-25 23:30
+date = 2026-12-25 23:31
 abi = 633
 packages = 117
 board = pc
-serial = 190
+serial = 191
 
 [avdemo]
 title = Avalonia
@@ -3098,18 +3098,18 @@ content = 37977c33a65520eeae20a567f13dec0b9a06d2803ee54b58fac49f5a3303e541
 
 [musegadget]
 title = MuseGadget
-version = 1.0.3
+version = 1.1.0
 category = Internet
 author = Korin OS
 summary = Fait du PC un gadget Muse (Muse Link) : l'app Muse l'appaire par Bluetooth LE, puis il sert les commandes de la Muse (Muse Gadget SDK de Meta)
-size = 228419
-installed = 695173
-sha256 = 4ca0277298ad3673afef134fde4f82f31e3be856d5597bd0169ac8347155f418
-file = pc/musegadget-1.0.3.opk
-needs = bluetooth, python, vibe, abi >= 633
+size = 524178
+installed = 1278643
+sha256 = 4b6267898135888fa87bded3f5fe3316ed6556d855816c81e92c1b8d1c5af540
+file = pc/musegadget-1.1.0.opk
+needs = pc >= 2026.11.165, bluetooth, python, vibe, abi >= 633
 required = 0
 restart = 0
-content = c75d7dc6c6c079019d8a5485bfa85a68e2705342dfb91733b78cf2ac240b6428
+content = ba0c21e64916f331ac958932d0766a12c5e4b7383d8a418e3e637a015ea68ed5
 
 [bluetooth]
 title = Bluetooth
