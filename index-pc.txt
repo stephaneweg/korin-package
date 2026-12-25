@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-25 23:20
+date = 2026-12-25 23:30
 abi = 633
 packages = 117
 board = pc
-serial = 189
+serial = 190
 
 [avdemo]
 title = Avalonia
@@ -726,18 +726,18 @@ content = d558ddbf43fe0f2a4e5fe4ba2217bc3f90951861ef25dd96dcb9870193406400
 
 [pc]
 title = Système Korin OS pour PC
-version = 2026.11.164
+version = 2026.11.165
 category = Système
 author = Korin OS
 summary = Le noyau, l'initrd, le chargeur, les services, les kits, Elegant, les commandes de /bin et les apps de base
-size = 35733926
-installed = 106787294
-sha256 = 35596e840d58751b74216247ac9f6e211bce8f6df06ebdf71c7a03ced9be335d
-file = pc/pc-2026.11.164.opk
+size = 35735034
+installed = 106793437
+sha256 = 6adac7ea6c43d011d1c2662fb16064e0b4d2dd17aa3d7e718e638269d6823644
+file = pc/pc-2026.11.165.opk
 needs = 
 required = 1
 restart = 1
-content = 6629990fe0fb4b649c0ae5ca0ced5166ad39a7d63e8beabaccb2de0e96134873
+content = 32a5742f30ce71e5c298d3b92c65e9798c7f75f8bc1bf63d860eeea3b46888e3
 
 [2048]
 title = 2048
