@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-26 02:22
+date = 2026-12-26 02:24
 abi = 633
 packages = 117
 board = pc
-serial = 194
+serial = 195
 
 [avdemo]
 title = Avalonia
@@ -131,18 +131,18 @@ content = a5291570837c523e096312d90adea9831b58b587d51cad440d98c283bf002cdc
 
 [spotify]
 title = Spotify
-version = 1.1.1
+version = 1.1.2
 category = Musique
 author = Korin OS
 summary = Spotify : le lecteur web de Spotify dans sa fenêtre (Widevine, sans Client ID), avec la carte de lecture
-size = 126127
-installed = 265551
-sha256 = 7f9a7dd3242d48835e65d380fb1734e1f919074ea95e242aad47bb81a6ab3c77
-file = pc/spotify-1.1.1.opk
-needs = jet, abi >= 626
+size = 131220
+installed = 274042
+sha256 = 4957623f69b3e22ef947fd1b8c03eff6dca0b82f99b2b93f1dcea35d0064d9fb
+file = pc/spotify-1.1.2.opk
+needs = jet >= 1.4.26, abi >= 626
 required = 0
 restart = 0
-content = c45a40982947947770e5e158e69a222ef41ad13dab9e4db2b961920226586572
+content = cb4d92ad57411c0c9b240b0e206c42ce1d7892b5df84e313c7600a7f089779a6
 
 [win16]
 title = Windows 3.x
