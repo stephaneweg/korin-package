@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-25 23:31
+date = 2026-12-26 00:50
 abi = 633
 packages = 117
 board = pc
-serial = 191
+serial = 192
 
 [avdemo]
 title = Avalonia
@@ -1266,18 +1266,18 @@ content = 305d2f20e84d80fc2b161055dea855698d1d8ff30c6cb9b61d370e9fa02b0e55
 
 [media]
 title = Media Player
-version = 1.0.10
+version = 1.0.11
 category = Multimédia
 author = Korin OS
 summary = 
-size = 331653
-installed = 680163
-sha256 = cbac563c789d0d5b2d55cb40bca27a5a2f9cfc82973abc646c30f8c794ab6f07
-file = pc/media-1.0.10.opk
+size = 332284
+installed = 680215
+sha256 = d0b6678939862bbdc004d81f684c581bcd408f25df5cf7ee12c98546efc036a7
+file = pc/media-1.0.11.opk
 needs = abi >= 626
 required = 0
 restart = 0
-content = 247da9c87abea679c2ee6c728f7f62affd8f44081630225d99a4fbf962c57270
+content = 5e951b7f3d2e6658592bf20df3d3baaf81f6a6c45e7555545cf61f5bcd8db565
 
 [mediaplayer]
 title = Lecteur multimédia
