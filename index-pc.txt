@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-26 00:50
+date = 2026-12-26 00:51
 abi = 633
 packages = 117
 board = pc
-serial = 192
+serial = 193
 
 [avdemo]
 title = Avalonia
@@ -1191,18 +1191,18 @@ content = 2a13f0d9215501be0d46fb33e5884d0c819c84a0cb40839d3d4d1284dd2031d9
 
 [jamendo]
 title = Jamendo
-version = 1.0.2
-category = Multimédia
+version = 1.0.3
+category = Musique
 author = Korin OS
 summary = La musique libre de Jamendo (Creative Commons) : populaires, nouveautés, recherche, radios par genre
-size = 2250419
-installed = 5819381
-sha256 = 633bff19e8670653baa5a35e05fcc8b7aaea536f1e3121c7f13eb7048c9045f6
-file = pc/jamendo-1.0.2.opk
+size = 2256378
+installed = 5827684
+sha256 = 23873cf346887a1c8df3b89e9d76cbc5a6cf493edd9563bb564797cf4aca1823
+file = pc/jamendo-1.0.3.opk
 needs = abi >= 626
 required = 0
 restart = 0
-content = 9dcc6ae967cf3770ce2c99171be88fcde48a3415e593ca9e6fbeae8163173869
+content = aa9b3c634c8597ead761b15b90df43adaae24bb7b4981a755f040453b33d77bb
 
 [koton]
 title = Koton
