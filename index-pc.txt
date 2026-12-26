@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-26 19:28
+date = 2026-12-26 21:00
 abi = 633
 packages = 117
 board = pc
-serial = 196
+serial = 197
 
 [avdemo]
 title = Avalonia
@@ -3155,3 +3155,18 @@ needs = abi >= 633
 required = 0
 restart = 0
 content = 47e137ac9f6e4545b6df6183964f435eaba8336cff298ad6724dfe7a374da249
+
+[korinedk]
+title = Korin EDK
+version = 1.0.0
+category = Internet
+author = Korin OS
+summary = Un client eD2k et Kad à la manière d'eMule et d'aMule : serveurs (server.met), recherches, transferts, partage, messages
+size = 2826323
+installed = 6990470
+sha256 = 99afd534d2298806d9dedd9e35d967979020188a19ec7103ebc7941f2c4cc61b
+file = pc/korinedk-1.0.0.opk
+needs = abi >= 633
+required = 0
+restart = 0
+content = 7423b17a9667d408963b9b1058fa4a4814e0aba2750faa2b1d9755a06d3709ca
