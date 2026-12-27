@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-27 02:22
+date = 2026-12-27 12:27
 abi = 633
 packages = 117
 board = pc
-serial = 199
+serial = 200
 
 [avdemo]
 title = Avalonia
@@ -3185,3 +3185,18 @@ needs = abi >= 633
 required = 0
 restart = 0
 content = 12204b784a8ee454e804c93450f57d9d32959577ae7e6a0940bfdc79d19320df
+
+[korinarcade]
+title = Korin Arcade
+version = 1.0.0
+category = Jeux
+author = Korin OS
+summary = Gérer une salle d'arcade en 3D : bornes, flippers, simulateurs, un snack, des lots contre des tickets, un atelier, un studio pour créer ses jeux, une équipe, des événements, 31 quêtes et cinq étoiles
+size = 2307499
+installed = 7650352
+sha256 = dd43691c230e18bf8d4ef60505c0f52835c5e6990e7ec77afc29fcc5e22e7a3d
+file = pc/korinarcade-1.0.0.opk
+needs = abi >= 633
+required = 0
+restart = 0
+content = 51511098a1e158a89a943812935666815aa01dff72a0f06ec2db4794984c0e1f
