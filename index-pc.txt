@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-26 23:07
+date = 2026-12-27 02:22
 abi = 633
 packages = 117
 board = pc
-serial = 198
+serial = 199
 
 [avdemo]
 title = Avalonia
@@ -3170,3 +3170,18 @@ needs = abi >= 633
 required = 0
 restart = 0
 content = 7423b17a9667d408963b9b1058fa4a4814e0aba2750faa2b1d9755a06d3709ca
+
+[korinville]
+title = Korinville
+version = 1.0.0
+category = Jeux
+author = Korin OS
+summary = Bâtir sa ville en 3D, vue de biais : maisons, commerces, champs, usines, services et merveilles, un train, un bateau, 59 quêtes, collections, médailles et cinquante niveaux, le jour et la nuit
+size = 4196334
+installed = 13438684
+sha256 = 3fb2a17468d63843f1ee597b833941ebe3ae41999a76b9b305e81fddd9899068
+file = pc/korinville-1.0.0.opk
+needs = abi >= 633
+required = 0
+restart = 0
+content = 12204b784a8ee454e804c93450f57d9d32959577ae7e6a0940bfdc79d19320df
