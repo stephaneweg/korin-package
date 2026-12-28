@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-28 20:41
+date = 2026-12-28 21:15
 abi = 633
 packages = 117
 board = pc
-serial = 210
+serial = 211
 
 [avdemo]
 title = Avalonia
@@ -3233,15 +3233,15 @@ content = 75d4aae5f37e61544400a5d58bc119d817378cb1d3fe3f9c988b5537d46b1ef2
 
 [boostercie]
 title = Booster & Cie
-version = 1.0.1
+version = 1.0.2
 category = Jeux
 author = Korin OS
 summary = Diriger un éditeur de cartes à collectionner en 3D : l'atelier, l'imprimerie, le magasin et la salle de jeu dans un seul complexe, des cartes qui vivent leur vie, des tournois, des commandes, une équipe, 30 quêtes et cinq étoiles
-size = 3397878
-installed = 10375075
-sha256 = c41c846fe44b2afa456cb4ba6f7c789dbd67f418af979292e5a1631c21c4834b
-file = pc/boostercie-1.0.1.opk
+size = 3409518
+installed = 10397172
+sha256 = 25a7a356c7d5fdd997ab8f2aa28e1aecafe5fc8e373bfb2ddcfc0fb4c600de9c
+file = pc/boostercie-1.0.2.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = a6bca7285679c909d9edf43ec086adc308ce570e7a0a460f3221b3bc1be1c0c2
+content = 00e12eb3d343eb5988d9ecd8688490408486caf2ecbe0330fbec250842ef37ed
