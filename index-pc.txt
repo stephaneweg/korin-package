@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-28 01:02
+date = 2026-12-28 02:09
 abi = 633
 packages = 117
 board = pc
-serial = 203
+serial = 204
 
 [avdemo]
 title = Avalonia
@@ -3203,15 +3203,15 @@ content = 8d773ac90f36b31dbb272cbbffa8437a71e4775c464087d48c7f731bb4e58aac
 
 [donjonsarl]
 title = Donjon SARL
-version = 1.0.0
+version = 1.0.1
 category = Jeux
 author = Korin OS
 summary = Gérer un donjon où tout est joué : 26 salles à enchaîner, des squelettes sous contrat, des coulisses, une taverne, une équipe, des événements, 32 quêtes et cinq étoiles, sans que les héros se doutent de rien
-size = 5367650
-installed = 15373615
-sha256 = 08862a6d17cc3eb9b31544cebed85332f51e5d24d68e6bf953b3380c0ace2b46
-file = pc/donjonsarl-1.0.0.opk
+size = 5372612
+installed = 15378025
+sha256 = 0ec24a2577ca9c867beb7815c1a4ea70e174eb80c8d2ea3221d3862eb3ef7375
+file = pc/donjonsarl-1.0.1.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = ce4c4763cd2b0b88368fac3a79378684d865031537078066f4de008130c38e32
+content = b235eadc027194d38cf1a19820fdbc16f65b5240b5d1dddc8fa0c0d1d33990bf
