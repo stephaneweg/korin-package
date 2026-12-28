@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-28 02:09
+date = 2026-12-28 02:27
 abi = 633
 packages = 117
 board = pc
-serial = 204
+serial = 205
 
 [avdemo]
 title = Avalonia
@@ -3215,3 +3215,18 @@ needs = abi >= 633
 required = 0
 restart = 0
 content = b235eadc027194d38cf1a19820fdbc16f65b5240b5d1dddc8fa0c0d1d33990bf
+
+[novacolonies]
+title = Nova Colonies
+version = 1.0.0
+category = Jeux
+author = Korin OS
+summary = Gérer une colonie spatiale en 3D : bâtir sur une grille hexagonale, explorer avec des drones, rechercher, construire des flottes, attaquer les pirates, rivaliser avec des empires et revoir les combats en cinématique
+size = 91233632
+installed = 117799647
+sha256 = 796760222aef0191eb9fea040c0703c3e2a1d72a04c6a698e7d65849d6e0558f
+file = pc/novacolonies-1.0.0.opk
+needs = abi >= 633
+required = 0
+restart = 0
+content = 75d4aae5f37e61544400a5d58bc119d817378cb1d3fe3f9c988b5537d46b1ef2
