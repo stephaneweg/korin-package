@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-28 19:58
+date = 2026-12-28 20:02
 abi = 633
 packages = 117
 board = pc
-serial = 207
+serial = 208
 
 [avdemo]
 title = Avalonia
@@ -3188,18 +3188,18 @@ content = 12204b784a8ee454e804c93450f57d9d32959577ae7e6a0940bfdc79d19320df
 
 [korinarcade]
 title = Korin Arcade
-version = 1.0.1
+version = 1.0.2
 category = Jeux
 author = Korin OS
 summary = Gérer une salle d'arcade en 3D : bornes, flippers, simulateurs, un snack, des lots contre des tickets, un atelier, un studio pour créer ses jeux, une équipe, des événements, 31 quêtes et cinq étoiles
-size = 2307598
-installed = 7650352
-sha256 = 3e386bc666772f52f8f89fbf961089897483637cd01c9b9feb89950ea8d78e57
-file = pc/korinarcade-1.0.1.opk
+size = 2461262
+installed = 8063991
+sha256 = 8f6c187ad026d78c8c3afb01090fa59c0e8c375b9c2cc426fea56c8ac34b5a8a
+file = pc/korinarcade-1.0.2.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 8d773ac90f36b31dbb272cbbffa8437a71e4775c464087d48c7f731bb4e58aac
+content = 69e21c743a462f0682d71d38797fa88e3a7701eed56324724917f375a1e6603a
 
 [donjonsarl]
 title = Donjon SARL
