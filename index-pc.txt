@@ -2,11 +2,11 @@
 [repo]
 model = pc
 name = korin-packages
-date = 2026-12-30 02:56
+date = 2026-12-30 04:38
 abi = 633
 packages = 117
 board = pc
-serial = 218
+serial = 219
 
 [avdemo]
 title = Avalonia
@@ -3248,15 +3248,15 @@ content = 00e12eb3d343eb5988d9ecd8688490408486caf2ecbe0330fbec250842ef37ed
 
 [grimoire]
 title = Grimoire
-version = 1.0.5
+version = 1.0.6
 category = Jeux
 author = Korin OS
 summary = Jeu de rôle projeté sur la table : un maître du jeu artificiel (Mistral ou Claude) raconte à voix haute, les joueurs répondent au micro, le moteur garde les règles et les dés. Avec deux jeux, Le Pont aux Corbeaux et La Montagne de braise
-size = 8072606
+size = 8072638
 installed = 22003006
-sha256 = 19cdbb009da396dfa714c2e4470669b84bcfbc7bfc05f89b0001178f6c14de12
-file = pc/grimoire-1.0.5.opk
+sha256 = 5d472f89392b712b9a8fcebe5c20fa2cb5442fee75959e5d19d9915a81f4dee2
+file = pc/grimoire-1.0.6.opk
 needs = abi >= 633
 required = 0
 restart = 0
-content = 6885ede20e9d0554d1ffd261ac6b696af56ec3bfdb233cd88f439bfb789c0ed9
+content = 774e4c05cee2e9d702e4410e5cad81f1f97eab8bc2e465675d35b4d9f0f2650f
